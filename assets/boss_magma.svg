@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="58%">
+      <stop offset="0%" stop-color="#450a14"/>
+      <stop offset="55%" stop-color="#1c060c"/>
+      <stop offset="100%" stop-color="#06040a"/>
+    </radialGradient>
+    <radialGradient id="lavaCore" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="35%" stop-color="#f97316"/>
+      <stop offset="75%" stop-color="#e11d48" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="264" r="226" fill="url(#lavaCore)"/>
+
+  <!-- Jagged Volcanic Obsidian Demon Horns -->
+  <g fill="#1c090e" stroke="#fb923c" stroke-width="4">
+    <path d="M174,198 C126,154 92,102 74,44 C128,74 166,112 208,158 Z"/>
+    <path d="M338,198 C386,154 420,102 438,44 C384,74 346,112 304,158 Z"/>
+  </g>
+  <!-- Colossal Obsidian Shell & Lava Cracks -->
+  <polygon points="256,82 408,166 432,344 256,456 80,344 104,166" fill="#18080c" stroke="#f43f5e" stroke-width="5"/>
+  <!-- Glowing Molten Fissures -->
+  <g fill="none" stroke="#fb923c" stroke-width="4" filter="url(#glow)">
+    <polyline points="256,82 256,160 198,214 114,190"/>
+    <polyline points="256,160 314,214 398,190"/>
+    <polyline points="198,214 156,318 96,336"/>
+    <polyline points="314,214 356,318 416,336"/>
+  </g>
+  <!-- Furnace Demon Face & Burning Maw -->
+  <polygon points="154,224 256,174 358,224 334,344 256,386 178,344" fill="#260910" stroke="#fb7185" stroke-width="4"/>
+  <g filter="url(#glow)">
+    <polygon points="184,242 238,262 198,274" fill="#fef08a"/>
+    <polygon points="328,242 274,262 314,274" fill="#fef08a"/>
+    <!-- Molten Furnace Maw -->
+    <polygon points="200,318 228,302 256,320 284,302 312,318 286,356 256,342 226,356" fill="#fb923c" stroke="#fef08a" stroke-width="2.5"/>
+  </g>
+  <!-- Blazing Chest Magma Core -->
+  <circle cx="256" cy="408" r="28" fill="#fef08a" filter="url(#glow)"/>
+  <circle cx="256" cy="408" r="18" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#0d3559"/>
+      <stop offset="55%" stop-color="#081a30"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </radialGradient>
+    <radialGradient id="iceGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shellGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e4068"/>
+      <stop offset="45%" stop-color="#0e223d"/>
+      <stop offset="100%" stop-color="#06101f"/>
+    </linearGradient>
+    <linearGradient id="serpentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="246" r="215" fill="url(#iceGlow)"/>
+
+  <!-- Rotating Abyssal Frost Rune Halo -->
+  <g stroke="#38bdf8" stroke-opacity="0.32" fill="none">
+    <circle cx="256" cy="256" r="204" stroke-width="2" stroke-dasharray="14 8"/>
+    <circle cx="256" cy="256" r="184" stroke-width="1.5"/>
+    <polygon points="256,56 429,156 429,356 256,456 83,356 83,156" stroke-width="1.5" stroke-opacity="0.28"/>
+  </g>
+
+  <!-- Floating Glacial Ice Lances -->
+  <g filter="url(#glow)" fill="url(#serpentGrad)" stroke="#e0f2fe" stroke-width="1.5">
+    <polygon points="78,94 128,158 106,162 100,180"/>
+    <polygon points="434,94 384,158 406,162 412,180"/>
+    <polygon points="62,286 122,262 114,284 126,298"/>
+    <polygon points="450,286 390,262 398,284 386,298"/>
+  </g>
+
+  <!-- Ancient Armored Tortoise Shell Dome -->
+  <path d="M98,358 C92,226 156,142 256,142 C356,142 420,226 414,358 C362,386 150,386 98,358 Z"
+        fill="url(#shellGrad)" stroke="#7dd3fc" stroke-width="4.5"/>
+  <!-- Hexagonal Frost-Rune Shell Plates -->
+  <g fill="none" stroke="#38bdf8" stroke-width="3" stroke-opacity="0.72">
+    <polygon points="256,164 316,198 316,266 256,300 196,266 196,198"/>
+    <polyline points="256,142 256,164"/>
+    <polyline points="316,198 386,198"/>
+    <polyline points="196,198 126,198"/>
+    <polyline points="316,266 398,312"/>
+    <polyline points="196,266 114,312"/>
+    <polyline points="256,300 256,374"/>
+  </g>
+  <!-- Center Glacial Crystal Crest -->
+  <polygon points="256,184 294,232 256,280 218,232" fill="#0ea5e9" fill-opacity="0.45" stroke="#e0f2fe" stroke-width="3" filter="url(#glow)"/>
+  <polygon points="256,200 278,232 256,264 234,232" fill="#bae6fd" fill-opacity="0.82"/>
+
+  <!-- Armored Tortoise Head (Lower Center) -->
+  <path d="M188,334 C194,292 222,276 256,276 C290,276 318,292 324,334 L306,408 C288,430 224,430 206,408 Z"
+        fill="#0c2038" stroke="#7dd3fc" stroke-width="4"/>
+  <!-- Tortoise Crown Ridges -->
+  <path d="M214,318 L256,292 L298,318 L280,350 L256,338 L232,350 Z" fill="#163c63" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Glowing Cyan Eyes -->
+  <g filter="url(#glow)">
+    <polygon points="212,352 242,360 222,374" fill="#e0f2fe"/>
+    <polygon points="300,352 270,360 290,374" fill="#e0f2fe"/>
+  </g>
+  <path d="M226,396 Q256,412 286,396" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Coiling Frost Serpent Wrapping Behind & Rising Above Shell -->
+  <path d="M116,372 C62,310 82,196 154,142 C202,106 290,94 342,130 C392,164 420,248 394,344"
+        fill="none" stroke="url(#serpentGrad)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M116,372 C62,310 82,196 154,142 C202,106 290,94 342,130 C392,164 420,248 394,344"
+        fill="none" stroke="#e0f2fe" stroke-width="4" stroke-dasharray="8 12" stroke-opacity="0.75"/>
+  <!-- Frost Serpent Head (Top Crest) -->
+  <g transform="translate(256,112)">
+    <path d="M-46,16 C-42,-28 -18,-54 0,-58 C18,-54 42,-28 46,16 L24,38 L0,28 L-24,38 Z"
+          fill="#0d2a49" stroke="#bae6fd" stroke-width="3.5"/>
+    <path d="M-32,-26 L-56,-62 L-18,-36 M32,-26 L56,-62 L18,-36" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2"/>
+    <g filter="url(#glow)">
+      <ellipse cx="-16" cy="-4" rx="8" ry="4.5" fill="#ffffff"/>
+      <ellipse cx="16" cy="-4" rx="8" ry="4.5" fill="#ffffff"/>
+    </g>
+    <path d="M-12,26 L-16,44 L-6,30 M12,26 L16,44 L6,30" fill="#e0f2fe"/>
+  </g>
+
+  <!-- Frost Sparks -->
+  <g fill="#e0f2fe" filter="url(#glow)">
+    <circle cx="146" cy="96" r="4"/><circle cx="378" cy="112" r="3.5"/>
+    <circle cx="94" cy="214" r="3"/><circle cx="424" cy="222" r="4"/>
+    <circle cx="152" cy="414" r="3.5"/><circle cx="364" cy="408" r="3"/>
+  </g>
+</svg>

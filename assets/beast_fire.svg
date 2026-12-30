@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#4c0d1f"/>
+      <stop offset="55%" stop-color="#1e0814"/>
+      <stop offset="100%" stop-color="#07050c"/>
+    </radialGradient>
+    <radialGradient id="sunAura" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.72"/>
+      <stop offset="42%" stop-color="#fb7185" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flameFeather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="75%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="goldBeak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="240" r="220" fill="url(#sunAura)"/>
+
+  <!-- Solar Halo Ring -->
+  <circle cx="256" cy="242" r="190" fill="none" stroke="#fde047" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="16 10"/>
+
+  <!-- Sweeping Layered Flaming Wings (Left & Right) -->
+  <g fill="url(#flameFeather)" stroke="#fef08a" stroke-width="2">
+    <path d="M236,294 C150,262 84,186 48,108 C114,136 164,182 216,232 Z"/>
+    <path d="M234,316 C136,304 68,256 36,196 C104,212 162,246 218,274 Z"/>
+    <path d="M240,342 C152,354 96,336 66,296 C126,304 176,308 228,314 Z"/>
+    <path d="M276,294 C362,262 428,186 464,108 C398,136 348,182 296,232 Z"/>
+    <path d="M278,316 C376,304 444,256 476,196 C408,212 350,246 294,274 Z"/>
+    <path d="M272,342 C360,354 416,336 446,296 C386,304 336,308 284,314 Z"/>
+  </g>
+
+  <!-- Royal Three-Plume Phoenix Crown Crest -->
+  <g filter="url(#glow)" fill="url(#flameFeather)" stroke="#fef9c3" stroke-width="2">
+    <path d="M256,166 C236,112 246,66 256,36 C266,66 276,112 256,166 Z"/>
+    <path d="M234,178 C196,128 186,84 180,58 C214,88 232,126 246,174 Z"/>
+    <path d="M278,178 C316,128 326,84 332,58 C298,88 280,126 266,174 Z"/>
+  </g>
+
+  <!-- Phoenix Chest & Neck Plumage -->
+  <path d="M188,364 C188,284 214,218 256,218 C298,218 324,284 324,364 L292,448 L256,420 L220,448 Z"
+        fill="#3b0a1a" stroke="#fb923c" stroke-width="3.5"/>
+  <path d="M214,328 Q256,368 298,328 Q276,396 256,412 Q236,396 214,328 Z" fill="url(#flameFeather)" opacity="0.9"/>
+
+  <!-- Regal Phoenix Head -->
+  <path d="M196,232 C198,176 226,148 256,148 C286,148 314,176 316,232 L294,288 L256,314 L218,288 Z"
+        fill="#580e24" stroke="#fde047" stroke-width="4"/>
+  <!-- Cheek Flame Plumes -->
+  <path d="M198,224 L154,202 L182,250 Z M314,224 L358,202 L330,250 Z" fill="url(#flameFeather)"/>
+  <!-- Radiant Golden Eyes -->
+  <g filter="url(#glow)">
+    <polygon points="212,216 244,226 222,238" fill="#fef9c3"/>
+    <polygon points="300,216 268,226 290,238" fill="#fef9c3"/>
+  </g>
+  <!-- Sharp Imperial Golden Beak -->
+  <polygon points="256,238 276,268 256,318 236,268" fill="url(#goldBeak)" stroke="#fef9c3" stroke-width="2.5"/>
+  <line x1="256" y1="238" x2="256" y2="314" stroke="#fef9c3" stroke-width="1.8" opacity="0.8"/>
+
+  <!-- Rising Solar Embers -->
+  <g fill="#fef08a" filter="url(#glow)">
+    <circle cx="118" cy="84" r="4.5"/><circle cx="394" cy="88" r="4.5"/>
+    <circle cx="92" cy="364" r="4"/><circle cx="420" cy="360" r="4"/>
+    <circle cx="172" cy="430" r="3.5"/><circle cx="344" cy="428" r="3.5"/>
+  </g>
+</svg>

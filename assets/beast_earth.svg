@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#3c260d"/>
+      <stop offset="56%" stop-color="#191109"/>
+      <stop offset="100%" stop-color="#070609"/>
+    </radialGradient>
+    <radialGradient id="amberAura" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#d97706" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldScale" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="40%" stop-color="#f59e0b"/>
+      <stop offset="85%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <linearGradient id="maneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#d6a26e"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="248" r="218" fill="url(#amberAura)"/>
+
+  <!-- Auspicious Golden Octagon Shield Halo -->
+  <g fill="none" stroke="#f5c451" stroke-opacity="0.38">
+    <polygon points="256,48 402,108 462,254 402,400 256,460 110,400 50,254 110,108" stroke-width="2.5"/>
+    <circle cx="256" cy="254" r="186" stroke-width="1.5" stroke-dasharray="10 8"/>
+  </g>
+
+  <!-- Branching Luminous Qilin Antlers -->
+  <g filter="url(#glow)" fill="none" stroke="#fef08a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214,174 C188,128 154,96 120,62 M168,116 L176,70 M144,92 L106,104" stroke-width="11"/>
+    <path d="M298,174 C324,128 358,96 392,62 M344,116 L336,70 M368,92 L406,104" stroke-width="11"/>
+    <path d="M214,174 C188,128 154,96 120,62 M298,174 C324,128 358,96 392,62" stroke="#ffffff" stroke-width="3.5"/>
+  </g>
+
+  <!-- Golden Cloud Mane & Armored Shoulders -->
+  <path d="M88,412 C96,304 148,254 256,254 C364,254 416,304 424,412 C364,444 148,444 88,412 Z"
+        fill="url(#goldScale)" stroke="#fef08a" stroke-width="4"/>
+  <!-- Earth Rune Breastplate Shield -->
+  <polygon points="256,308 318,342 302,422 256,448 210,422 194,342" fill="#291808" stroke="#fde047" stroke-width="3.5"/>
+  <polygon points="256,332 292,354 282,404 256,422 230,404 220,354" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+
+  <!-- Swirling Auspicious Golden Mane Tufts -->
+  <g fill="url(#maneGrad)" stroke="#fef3c7" stroke-width="2">
+    <path d="M162,216 C122,202 100,242 126,274 C106,296 124,334 166,326 Z"/>
+    <path d="M350,216 C390,202 412,242 386,274 C406,296 388,334 346,326 Z"/>
+  </g>
+
+  <!-- Noble Dragon-Qilin Head -->
+  <path d="M178,224 C178,162 216,136 256,136 C296,136 334,162 334,224 L314,316 C292,344 220,344 198,316 Z"
+        fill="#3a2109" stroke="#fde68a" stroke-width="4.5"/>
+  <!-- Forehead Imperial Diamond Crest -->
+  <polygon points="256,154 276,184 256,214 236,184" fill="#fde047" stroke="#ffffff" stroke-width="2" filter="url(#glow)"/>
+  <!-- Glowing Amber-Gold Eyes -->
+  <g filter="url(#glow)">
+    <polygon points="196,226 238,236 212,250" fill="#fef9c3"/>
+    <polygon points="316,226 274,236 300,250" fill="#fef9c3"/>
+  </g>
+  <!-- Snout & Whiskers -->
+  <path d="M222,284 Q256,304 290,284" fill="none" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M198,274 C148,284 126,312 102,302 M314,274 C364,284 386,312 410,302"
+        fill="none" stroke="#fef08a" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Floating Golden Rune Sparks -->
+  <g fill="#fef08a" filter="url(#glow)">
+    <circle cx="96" cy="176" r="4.5"/><circle cx="416" cy="176" r="4.5"/>
+    <circle cx="256" cy="84" r="5"/><circle cx="144" cy="404" r="3.5"/><circle cx="368" cy="404" r="3.5"/>
+  </g>
+</svg>

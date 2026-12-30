@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="52%" stop-color="#140624"/>
+      <stop offset="100%" stop-color="#05030b"/>
+    </radialGradient>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="28%" stop-color="#e879f9"/>
+      <stop offset="65%" stop-color="#9333ea" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldRift" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="230" fill="url(#voidCore)"/>
+
+  <!-- Shattered Celestial Bagua Rift Rings -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="256" cy="256" r="212" stroke="#c084fc" stroke-width="3" stroke-dasharray="24 14" stroke-opacity="0.7"/>
+    <circle cx="256" cy="256" r="184" stroke="#fde047" stroke-width="2.5" stroke-dasharray="12 10" stroke-opacity="0.65"/>
+    <polygon points="256,36 446,146 446,366 256,476 66,366 66,146" stroke="#e879f9" stroke-width="2" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Crackling Purple-Gold Void Lightning Bolts -->
+  <g fill="none" stroke="url(#goldRift)" stroke-width="4" filter="url(#glow)">
+    <polyline points="56,112 128,154 114,192 180,214"/>
+    <polyline points="456,112 384,154 398,192 332,214"/>
+    <polyline points="56,400 132,354 120,316 184,296"/>
+    <polyline points="456,400 380,354 392,316 328,296"/>
+    <polyline points="256,38 242,102 268,128 256,164"/>
+    <polyline points="256,474 270,410 244,384 256,348"/>
+  </g>
+
+  <!-- Eldritch Dimensional Outer Eye Crest -->
+  <path d="M52,256 C116,136 186,108 256,108 C326,108 396,136 460,256 C396,376 326,404 256,404 C186,404 116,376 52,256 Z"
+        fill="#130521" stroke="#e879f9" stroke-width="6" filter="url(#glow)"/>
+  <path d="M84,256 C138,166 196,144 256,144 C316,144 374,166 428,256 C374,346 316,368 256,368 C196,368 138,346 84,256 Z"
+        fill="#24083e" stroke="#fde047" stroke-width="3"/>
+
+  <!-- Colossal Luminous Violet-Gold Iris -->
+  <circle cx="256" cy="256" r="96" fill="url(#voidCore)" stroke="#fef08a" stroke-width="4" filter="url(#glow)"/>
+  <circle cx="256" cy="256" r="70" fill="none" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <!-- Razor-Sharp Vertical Chaos Slit Pupil -->
+  <path d="M256,162 C282,216 282,296 256,350 C230,296 230,216 256,162 Z" fill="#05020a" stroke="#fef08a" stroke-width="3"/>
+  <ellipse cx="256" cy="256" rx="8" ry="44" fill="#fef08a" filter="url(#glow)"/>
+
+  <!-- Orbiting Mini Chaos Stars -->
+  <g fill="#fef08a" filter="url(#glow)">
+    <circle cx="122" cy="96" r="5"/><circle cx="390" cy="96" r="5"/>
+    <circle cx="122" cy="416" r="5"/><circle cx="390" cy="416" r="5"/>
+  </g>
+</svg>

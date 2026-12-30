@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#0b3154"/>
+      <stop offset="56%" stop-color="#071528"/>
+      <stop offset="100%" stop-color="#040812"/>
+    </radialGradient>
+    <radialGradient id="frostAura" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bladeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="252" r="224" fill="url(#frostAura)"/>
+
+  <!-- Halo of 8 Floating Spectral Frozen Greatswords! -->
+  <g transform="translate(256,256)" fill="url(#bladeGrad)" stroke="#e0f2fe" stroke-width="1.5" filter="url(#glow)">
+    <g transform="rotate(0)"><polygon points="0,-230 12,-145 0,-130 -12,-145"/></g>
+    <g transform="rotate(45)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+    <g transform="rotate(90)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+    <g transform="rotate(135)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+    <g transform="rotate(180)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+    <g transform="rotate(225)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+    <g transform="rotate(270)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+    <g transform="rotate(315)"><polygon points="0,-226 11,-148 0,-134 -11,-148"/></g>
+  </g>
+
+  <!-- Shattered Ice Crown & Armored Ghostly War-Helm -->
+  <path d="M126,398 C134,308 176,278 256,278 C336,278 378,308 386,398 L340,456 L172,456 Z"
+        fill="#0a1f38" stroke="#38bdf8" stroke-width="4"/>
+  <!-- High Collar Ice Spikes -->
+  <polygon points="128,334 94,250 176,288" fill="#0e2c4d" stroke="#7dd3fc" stroke-width="3"/>
+  <polygon points="384,334 418,250 336,288" fill="#0e2c4d" stroke="#7dd3fc" stroke-width="3"/>
+
+  <!-- Spectral Sword-Sovereign Helm -->
+  <path d="M174,234 C176,162 214,126 256,126 C298,126 336,162 338,234 L314,324 L256,356 L198,324 Z"
+        fill="#061426" stroke="#bae6fd" stroke-width="4.5"/>
+  <!-- Shattered Frost Crown Spires -->
+  <g fill="url(#bladeGrad)" stroke="#ffffff" stroke-width="2" filter="url(#glow)">
+    <polygon points="256,64 274,142 256,158 238,142"/>
+    <polygon points="200,96 232,148 206,162 188,136"/>
+    <polygon points="312,96 280,148 306,162 324,136"/>
+  </g>
+  <!-- Dark Visor Slit & Burning Spectral Cyan Eyes -->
+  <polygon points="188,232 256,248 324,232 308,274 256,286 204,274" fill="#02060e" stroke="#38bdf8" stroke-width="2"/>
+  <g filter="url(#glow)">
+    <polygon points="204,248 242,256 218,266" fill="#ffffff"/>
+    <polygon points="308,248 270,256 294,266" fill="#ffffff"/>
+  </g>
+  <!-- Glowing Ice Sword Sigil on Chest -->
+  <polygon points="256,368 274,404 256,440 238,404" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2.5" filter="url(#glow)"/>
+</svg>
