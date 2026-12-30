@@ -19,7 +19,7 @@
 <p class="auth-sub">五圣割草无双 · 验印入府</p>
 <div class="auth-tabs">
 <button class="auth-tab active" id="tab-login" type="button">仙籍登录</button>
-<button class="auth-tab" id="tab-register" type="button">注册仙籍<span class="tab-lock">未开放</span></button>
+<button class="auth-tab" id="tab-register" type="button">注册仙籍<span class="tab-lock" id="reg-tab-lock">未开放</span></button>
 </div>
 <div class="auth-panel active" id="panel-login">
 <label class="auth-field">
@@ -42,22 +42,23 @@
 <div class="auth-foot">测试账号由制作人统一发放</div>
 </div>
 <div class="auth-panel" id="panel-register">
-<div class="reg-lock-banner">
+<div class="reg-lock-banner" id="reg-lock-banner">
 <strong>内测限号 · 暂未开放自助注册</strong>
 <p>当前账号由制作人统一发放，后续公测将在此开放注册。</p>
 </div>
-<label class="auth-field disabled">
+<label class="auth-field disabled" id="reg-field-user">
 <span>仙籍账号</span>
-<input type="text" placeholder="暂未开放" disabled />
+<input type="text" id="reg-user" placeholder="暂未开放" autocomplete="username" disabled />
 </label>
-<label class="auth-field disabled">
+<label class="auth-field disabled" id="reg-field-nick">
 <span>道号</span>
-<input type="text" placeholder="暂未开放" disabled />
+<input type="text" id="reg-nick" placeholder="暂未开放" disabled />
 </label>
-<label class="auth-field disabled">
+<label class="auth-field disabled" id="reg-field-pass">
 <span>口令密码</span>
-<input type="password" placeholder="暂未开放" disabled />
+<input type="password" id="reg-pass" placeholder="暂未开放" autocomplete="new-password" disabled />
 </label>
+<div class="auth-error" id="reg-error"></div>
 <button class="btn auth-submit" id="btn-auth-register" type="button" disabled>暂未开放注册</button>
 </div>
 </div>
@@ -83,6 +84,7 @@
 <span class="res-item gold"><em class="res-label">残片</em><b id="meta-shards">0</b></span>
 <span class="res-item"><em class="res-label">最高斩</em><b id="meta-best">0</b></span>
 <span class="user-tag" id="meta-user">未登录</span>
+<button class="btn btn-quiet" id="btn-export-stats" type="button" title="复制本账号战绩码发给制作人统计">战绩码</button>
 <button class="btn btn-quiet" id="btn-logout" type="button">切号</button>
 </div>
 </header>

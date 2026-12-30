@@ -1,0 +1,49 @@
+{
+  "ALLOW_REGISTER": false,
+  "SALT": "wuxing_taixu_beta_2026",
+  "UPDATED_AT": "2026-12-30T09:16:08.835Z",
+  "ACCOUNTS": [
+    {
+      "username": "admin",
+      "nickname": "太虚掌门",
+      "role": "admin",
+      "disabled": false,
+      "passHash": "bcabd0d845f5c2cb9fd898e9344e28358affc66ad095b5317280679ce5d50f6b"
+    },
+    {
+      "username": "qinyuan",
+      "nickname": "秦渊道友",
+      "role": "tester",
+      "disabled": false,
+      "passHash": "d1c8bd368d572744f8766e628fe2b732b428888460119bbd2a81561e6809c8c3"
+    },
+    {
+      "username": "zhouyu",
+      "nickname": "周宇道友",
+      "role": "tester",
+      "disabled": false,
+      "passHash": "1f23217519bd32c2e8e041e039e0b8e65adbc089f5c6612b12d46f243ca25297"
+    },
+    {
+      "username": "lingcanhong",
+      "nickname": "凌灿鸿道友",
+      "role": "tester",
+      "disabled": false,
+      "passHash": "4dd0ec522ac4c8b53ccd8ee3f2f995c4fe661929cafab833b33aa6e869d853f5"
+    },
+    {
+      "username": "liujunjie",
+      "nickname": "刘俊杰道友",
+      "role": "tester",
+      "disabled": false,
+      "passHash": "397c21ed3c782c7503242d0cfc9df652c9c0a80e62250aa6af1003af8efc3820"
+    },
+    {
+      "username": "wushangxiao",
+      "nickname": "巫尚霄道友",
+      "role": "tester",
+      "disabled": false,
+      "passHash": "3739ab73476ad7ef4ca8bdf5b30db3ef37341afe43d7561f4cf999821bc962e6"
+    }
+  ]
+}
