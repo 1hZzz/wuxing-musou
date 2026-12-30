@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>《五行太虚 · 割草无双》60fps 实时五行合体 × 时空黑洞肉鸽</title>
+<title>五行太虚 · 五圣无双</title>
 <link rel="stylesheet" href="app.min.css" />
 </head>
 <body>
@@ -11,99 +11,128 @@
 <section class="screen active" id="auth-screen">
 <div class="auth-wrap">
 <div class="auth-card" id="auth-card">
-<div class="auth-badge">🔐 限号内测 · 制作人统一配置发号</div>
-<h1>☯ 五行太虚 · 五圣割草无双</h1>
-<p class="auth-sub">验证测试仙籍后进入专属洞府（各账号独立存档 · 后续开放公测注册）</p>
+<div class="seal-row">
+<span class="cinnabar-seal">内测</span>
+<span class="auth-edition">太虚仙籍 · 限号测试版</span>
+</div>
+<h1 class="brand-title">五行太虚</h1>
+<p class="auth-sub">五圣割草无双 · 验印入府</p>
 <div class="auth-tabs">
-<button class="auth-tab active" id="tab-login" type="button">🔑 仙籍登录</button>
-<button class="auth-tab" id="tab-register" type="button">📜 注册仙籍 <span class="tab-lock">暂未开放</span></button>
+<button class="auth-tab active" id="tab-login" type="button">仙籍登录</button>
+<button class="auth-tab" id="tab-register" type="button">注册仙籍<span class="tab-lock">未开放</span></button>
 </div>
 <div class="auth-panel active" id="panel-login">
 <label class="auth-field">
 <span>仙籍账号</span>
-<input type="text" id="auth-user" placeholder="输入制作人发放的测试账号" autocomplete="username" />
+<input type="text" id="auth-user" placeholder="输入测试账号" autocomplete="username" />
 </label>
 <label class="auth-field">
 <span>口令密码</span>
 <div class="pw-row">
 <input type="password" id="auth-pass" placeholder="输入口令密码" autocomplete="current-password" />
-<button class="btn pw-eye" id="btn-toggle-pw" type="button" title="显示/隐藏密码">👁️</button>
+<button class="btn pw-eye" id="btn-toggle-pw" type="button" aria-label="显示或隐藏密码">显</button>
 </div>
 </label>
 <label class="auth-check">
 <input type="checkbox" id="auth-remember" checked />
-<span>在本机保持登录状态（刷新自动进入洞府）</span>
+<span>记住本机登录态</span>
 </label>
 <div class="auth-error" id="auth-error"></div>
-<button class="btn btn-gold auth-submit" id="btn-auth-login" type="button">✦ 验证仙籍 · 踏入洞府</button>
-<div class="auth-foot">还没有测试账号？请联系制作人领取统一发放的账号密码。</div>
+<button class="btn btn-seal auth-submit" id="btn-auth-login" type="button">验印入府</button>
+<div class="auth-foot">测试账号由制作人统一发放</div>
 </div>
 <div class="auth-panel" id="panel-register">
 <div class="reg-lock-banner">
-<strong>🔒 内测限号 · 暂未开放自助注册</strong>
-<p>当前版本由制作人统一配置并向受邀道友发放账号密码；注册入口已预留，待后续开放公测后即可直接在此创建仙籍！</p>
+<strong>内测限号 · 暂未开放自助注册</strong>
+<p>当前账号由制作人统一发放，后续公测将在此开放注册。</p>
 </div>
 <label class="auth-field disabled">
-<span>拟定仙籍账号</span>
-<input type="text" placeholder="暂未开放自助注册" disabled />
+<span>仙籍账号</span>
+<input type="text" placeholder="暂未开放" disabled />
 </label>
 <label class="auth-field disabled">
-<span>道号昵称</span>
-<input type="text" placeholder="暂未开放自助注册" disabled />
+<span>道号</span>
+<input type="text" placeholder="暂未开放" disabled />
 </label>
 <label class="auth-field disabled">
-<span>设置口令密码</span>
-<input type="password" placeholder="暂未开放自助注册" disabled />
+<span>口令密码</span>
+<input type="password" placeholder="暂未开放" disabled />
 </label>
-<button class="btn auth-submit" id="btn-auth-register" type="button" disabled>🔒 暂未开放注册（请联系制作人领号）</button>
+<button class="btn auth-submit" id="btn-auth-register" type="button" disabled>暂未开放注册</button>
 </div>
 </div>
 </div>
 </section>
 <section class="screen" id="sanctuary-screen">
-<div class="sanc-wrap">
-<div class="sanc-header">
+<div class="sanc-shell">
+<header class="sanc-topbar">
+<div class="sanc-brand">
+<span class="cinnabar-seal sm">太虚</span>
 <div>
-<h1>☯ 五行太虚 · 五圣割草无双</h1>
-<p>青龙白虎朱雀玄武麒麟 × 31 种五行盲盒合体神通 × 16 组隐藏时空黑洞/时停共鸣</p>
+<h1>五行太虚</h1>
+<span class="sanc-subtitle">五圣无双 · 献祭合体</span>
 </div>
+</div>
+<nav class="sanc-nav" aria-label="洞府分殿">
+<button class="nav-tab active" id="nav-prep" type="button">出征备战</button>
+<button class="nav-tab" id="nav-cultivate" type="button">洞府修为</button>
+<button class="nav-tab" id="btn-open-codex" type="button">万象秘录 <span class="nav-count" id="meta-codex">0/47</span></button>
+</nav>
 <div class="meta-bar">
-<span class="pill user-pill" id="meta-user">👤 未登录</span>
-<span class="pill purple" id="meta-insights">🔮 悟道点 0</span>
-<span class="pill gold" id="meta-shards">✨ 天道残片 0</span>
-<span class="pill" id="meta-codex">📜 万象秘录 0/47</span>
-<span class="pill" id="meta-best">☠ 最高斩杀 0</span>
-<button class="btn btn-purple" id="btn-open-codex">📜 47条盲盒图鉴</button>
-<button class="btn" id="btn-logout" title="退出当前账号并切换其他仙籍">🔄 切换账号</button>
+<span class="res-item"><em class="res-label">悟道</em><b id="meta-insights">0</b></span>
+<span class="res-item gold"><em class="res-label">残片</em><b id="meta-shards">0</b></span>
+<span class="res-item"><em class="res-label">最高斩</em><b id="meta-best">0</b></span>
+<span class="user-tag" id="meta-user">未登录</span>
+<button class="btn btn-quiet" id="btn-logout" type="button">切号</button>
 </div>
+</header>
+<main class="sanc-pane active" id="pane-prep">
+<div class="prep-top-grid">
+<section class="lacquer-box">
+<div class="box-head">
+<h2>择境 · 秘境阶位</h2>
+<span class="box-hint">五行总量随境界递进解放</span>
 </div>
-<div class="panel">
-<h2>
-<span>1. 秘境境界与本局天道法则（有限槽位 · 拒绝一把全集齐）</span>
-<button class="btn btn-purple" id="btn-reroll-law" style="padding:6px 12px;font-size:12px">🎲 改换本局天道法则</button>
-</h2>
 <div class="realm-grid" id="realm-grid"></div>
+</section>
+<section class="lacquer-box law-box">
+<div class="box-head">
+<h2>本局天劫</h2>
+<button class="btn btn-sm" id="btn-reroll-law" type="button">改换天劫</button>
+</div>
 <div class="law-banner" id="sanc-law-banner"></div>
+</section>
 </div>
-<div class="panel">
-<h2>
-<span>2. 契约起始五方圣兽（随斩杀与通关渐进解锁 · 满阶 Lv.5 二选一互斥化形）</span>
-<button class="btn btn-gold" id="btn-play" style="padding:10px 26px;font-size:15px">✦ 踏入秘境 · 立刻开割！</button>
-</h2>
+<section class="lacquer-box beast-stage">
+<div class="box-head">
+<h2>契约起始圣兽</h2>
+<span class="box-hint">双系同阶拾灵核献祭合体 · 满阶五级二选一化形</span>
+</div>
 <div class="elem-pick-grid" id="start-elem-grid"></div>
-<div style="font-size:12px;color:#9aa5bc;margin-top:10px;line-height:1.55">
-<strong>五行守恒与献祭融合</strong>：每局严格限定 <strong>五行总量(3/4/5) · 3功法 · 2灵宝 · 1时+1空</strong>。融合圣体将<strong>献祭消耗参与融合的基础圣兽</strong>（后续不再刷出已炼化系，选项精准收束），锻造出可淬炼升阶的强力圣体主武并<strong>破封解锁专属 [E] 融合终结技</strong>！<br>
-<strong>操作手感</strong>：<code>WASD</code>/鼠标走位，<strong><code>Space</code>/右键</strong> 穿怪闪步挂易伤，蓄满按 <strong><code>E</code> / 点击底部法印</strong> 释放融合终结技，升级支持 <code>1/2/3</code> 秒选与 <code>R</code> 刷新！
+</section>
+<footer class="prep-footer">
+<div class="keycap-guide">
+<span><kbd>WASD</kbd> / 鼠标 走位</span>
+<span><kbd>Space</kbd> / 右键 破空闪步</span>
+<span><kbd>E</kbd> 融合终结技</span>
+<span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 择牌 · <kbd>R</kbd> 刷新</span>
 </div>
+<button class="btn btn-seal btn-launch" id="btn-play" type="button">启阵 · 踏入秘境</button>
+</footer>
+</main>
+<main class="sanc-pane" id="pane-cultivate">
+<section class="lacquer-box">
+<div class="box-head">
+<h2>当前道体总览</h2>
+<span class="box-hint">永久生效于全部秘境对局</span>
 </div>
-<div class="panel">
-<h2><span>3. 洞府局外养成（人物属性永久成长 · 流派按主属性精准配点）</span></h2>
 <div class="stat-summary-bar" id="sanc-stat-summary"></div>
-<h3 class="talent-subhead">⚔️ 常规人物属性（割草获取 ✨ 天道残片 强化）</h3>
+<h3 class="talent-subhead">体魄五常 <small>消耗 天道残片</small></h3>
 <div class="talent-grid" id="talent-grid-normal"></div>
-<h3 class="talent-subhead" style="margin-top:14px">🌟 特殊人物属性（拆 47 条盲盒图鉴获取 🔮 悟道点 强化）</h3>
+<h3 class="talent-subhead" style="margin-top:18px">玄机九窍 <small>消耗 悟道点（首拆图鉴获取）</small></h3>
 <div class="talent-grid" id="talent-grid-special"></div>
-</div>
+</section>
+</main>
 </div>
 </section>
 <section class="screen" id="game-screen">
@@ -111,28 +140,27 @@
 <div class="hud-top">
 <div class="xp-bar"><div class="xp-fill" id="hud-xp-fill" style="width:0%"></div></div>
 <div class="hud-row">
-<div class="hud-group">
+<div class="hud-group hud-vitals">
 <div class="hp-hud">
-<span>❤️</span>
+<span class="lv-seal" id="hud-lv">Lv.1</span>
 <div class="hp-mini"><div class="hp-mini-fill" id="hud-hp-fill" style="width:100%"></div></div>
-<span id="hud-hp-text">120/120</span>
+<span class="num-text" id="hud-hp-text">90/90</span>
 </div>
-<span class="pill gold" id="hud-lv">Lv.1</span>
-<span class="pill" id="hud-kills">☠ 0 斩</span>
-<span class="pill gold" id="hud-revive" style="display:none">🔥 重生×1</span>
-<span class="pill gold" id="hud-streak" style="display:none">🔥 0 连斩</span>
-<span class="pill purple" id="hud-dash">⚡ 闪步就绪 [Space]</span>
+<span class="hud-stat" id="hud-kills">0 斩</span>
+<span class="hud-stat gold" id="hud-dash">闪步就绪 [Space]</span>
+<span class="hud-stat red" id="hud-revive" style="display:none">重生×1</span>
+<span class="hud-stat" id="hud-streak" style="display:none">0 连斩</span>
 </div>
-<div class="hud-group">
-<span class="pill purple" id="hud-time">⏱ 00:00 / 02:45</span>
-<span class="pill" id="hud-codex-mini">📜 0/47</span>
+<div class="hud-center-clock">
+<span class="clock-time" id="hud-time">00:00 / 02:45</span>
+<span class="clock-codex" id="hud-codex-mini">秘录 0/47</span>
 </div>
-<div class="hud-group">
-<button class="btn" id="btn-hud-pause" style="padding:5px 10px;font-size:11.5px">⏸️ 暂停/构筑 [Esc]</button>
-<button class="btn" id="btn-toggle-mouse" style="padding:5px 10px;font-size:11.5px">🖱️ 鼠标跟随: 开</button>
-<button class="btn" id="btn-hud-codex" style="padding:5px 10px;font-size:11.5px">📜 图鉴</button>
-<button class="btn" id="btn-mute" style="padding:5px 10px;font-size:11.5px">🔊</button>
-<button class="btn btn-exit" id="btn-quit" title="结算已得天道残片并退出返回洞府" style="padding:5px 12px;font-size:11.5px">🚪 退出</button>
+<div class="hud-group hud-utils">
+<button class="btn-hud" id="btn-hud-pause" type="button">暂停</button>
+<button class="btn-hud" id="btn-toggle-mouse" type="button">鼠标跟随:开</button>
+<button class="btn-hud" id="btn-hud-codex" type="button">秘录</button>
+<button class="btn-hud" id="btn-mute" type="button" aria-label="静音开关">音:开</button>
+<button class="btn-hud exit" id="btn-quit" type="button" title="结算已得残片并返回洞府">退府</button>
 </div>
 </div>
 <div class="hud-slots-bar" id="hud-slots"></div>
@@ -142,13 +170,13 @@
 <img class="boss-portrait" id="boss-portrait" src="" alt="" />
 <div class="boss-hud-main">
 <div class="boss-hud-head">
-<span id="boss-name">🔥 妖王</span>
-<span id="boss-hp-text">0 / 0</span>
+<span id="boss-name">魔尊</span>
+<span class="num-text" id="boss-hp-text">0 / 0</span>
 </div>
 <div class="boss-bar-track">
 <div class="boss-bar-ghost" id="boss-hp-ghost" style="width:100%"></div>
 <div class="boss-bar-fill" id="boss-hp-fill" style="width:100%"></div>
-<div class="boss-phase-notch" title="50% 狂暴分界线"></div>
+<div class="boss-phase-notch" title="半血狂暴线"></div>
 </div>
 </div>
 </div>
@@ -173,14 +201,14 @@
 <div class="combo-bar-track"><div class="combo-bar-fill" id="combo-bar-fill" style="width:100%"></div></div>
 </div>
 <div class="hud-buffs" id="hud-buffs"></div>
-<button class="ult-orb-btn locked" id="ult-orb-btn" title="融合出圣体合击（或单圣升至 Lv.5）破封解锁专属终结技！蓄满后按 E 或点击释放！">
+<button class="ult-orb-btn locked" id="ult-orb-btn" type="button" title="融合出圣体（或单圣满阶）解锁专属终结技，蓄满按 E 释放">
 <div class="ult-orb-ring">
 <div class="ult-orb-core">
-<span class="ult-orb-icon" id="ult-orb-icon">🔒</span>
+<span class="ult-orb-icon" id="ult-orb-icon">封</span>
 <span class="ult-orb-pct" id="ult-orb-pct">未觉醒</span>
 </div>
 </div>
-<span class="ult-orb-name" id="ult-orb-name">融合圣体(或单圣Lv.5)解锁终结技</span>
+<span class="ult-orb-name" id="ult-orb-name">融合圣体解锁终结技</span>
 </button>
 <div class="hud-bottom">
 <div class="elem-strip" id="hud-elements"></div>
@@ -196,10 +224,10 @@
 </div>
 </div>
 <div class="modal-bg" id="codex-modal">
-<div class="modal-box" style="width:min(820px,100%)">
-<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+<div class="modal-box" style="width:min(860px,100%)">
+<div class="codex-head">
 <h2 id="codex-title" style="margin:0"></h2>
-<button class="btn" id="btn-codex-close">✕ 关闭</button>
+<button class="btn btn-sm" id="btn-codex-close" type="button">关闭</button>
 </div>
 <div id="codex-body"></div>
 </div>
