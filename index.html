@@ -140,12 +140,12 @@
 <section class="screen" id="game-screen">
 <canvas id="arena-canvas"></canvas>
 <div class="hud-top">
-<div class="xp-bar"><div class="xp-fill" id="hud-xp-fill" style="width:0%"></div></div>
+<div class="xp-bar"><div class="xp-fill" id="hud-xp-fill" style="transform:scaleX(0)"></div></div>
 <div class="hud-row">
 <div class="hud-group hud-vitals">
 <div class="hp-hud">
 <span class="lv-seal" id="hud-lv">Lv.1</span>
-<div class="hp-mini"><div class="hp-mini-fill" id="hud-hp-fill" style="width:100%"></div></div>
+<div class="hp-mini"><div class="hp-mini-fill" id="hud-hp-fill" style="transform:scaleX(1)"></div></div>
 <span class="num-text" id="hud-hp-text">90/90</span>
 </div>
 <span class="hud-stat" id="hud-kills">0 斩</span>
@@ -159,6 +159,7 @@
 </div>
 <div class="hud-group hud-utils">
 <button class="btn-hud" id="btn-hud-pause" type="button">暂停</button>
+<button class="btn-hud" id="btn-perf" type="button" title="切换极速模式以降低显卡占用">画质:标准</button>
 <button class="btn-hud" id="btn-toggle-mouse" type="button">鼠标跟随:开</button>
 <button class="btn-hud" id="btn-hud-codex" type="button">秘录</button>
 <button class="btn-hud" id="btn-mute" type="button" aria-label="静音开关">音:开</button>
@@ -176,8 +177,8 @@
 <span class="num-text" id="boss-hp-text">0 / 0</span>
 </div>
 <div class="boss-bar-track">
-<div class="boss-bar-ghost" id="boss-hp-ghost" style="width:100%"></div>
-<div class="boss-bar-fill" id="boss-hp-fill" style="width:100%"></div>
+<div class="boss-bar-ghost" id="boss-hp-ghost" style="transform:scaleX(1)"></div>
+<div class="boss-bar-fill" id="boss-hp-fill" style="transform:scaleX(1)"></div>
 <div class="boss-phase-notch" title="半血狂暴线"></div>
 </div>
 </div>
@@ -200,7 +201,7 @@
 <span class="combo-count" id="combo-count">0 斩</span>
 </div>
 <div class="combo-title" id="combo-title">丙 · 破阵</div>
-<div class="combo-bar-track"><div class="combo-bar-fill" id="combo-bar-fill" style="width:100%"></div></div>
+<div class="combo-bar-track"><div class="combo-bar-fill" id="combo-bar-fill" style="transform:scaleX(1)"></div></div>
 </div>
 <div class="hud-buffs" id="hud-buffs"></div>
 <button class="ult-orb-btn locked" id="ult-orb-btn" type="button" title="融合出圣体（或单圣满阶）解锁专属终结技，蓄满按 E 释放">
